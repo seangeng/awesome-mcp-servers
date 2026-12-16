@@ -67,6 +67,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[AWS Nova Canvas](https://github.com/awslabs/mcp/tree/main/src/nova-canvas-mcp-server)** - Generate images using Amazon Nova Canvas with text prompts and color guidance.
 - **[Axiom](https://github.com/axiomhq/mcp-server-axiom)** - Query and analyze your Axiom logs, traces, and all other event data in natural language
 - **[Azure DevOps](https://github.com/microsoft/azure-devops-mcp)** - The MCP server for Azure DevOps, bringing the power of Azure DevOps directly to your agents.
+- **[B3IQ Platform](https://github.com/b3-fun/b3iq-skills)** - Isolated Linux microVM sandboxes, managed headless browsers, rendering, durable routines, and serverless inference for AI agents via remote Streamable HTTP MCP (`https://api.b3iq.org/mcp`) or local stdio (`@b3iq/mcp`) from [B3IQ](https://b3iq.org/platform).
 - **[Bankless Onchain](https://github.com/bankless/onchain-mcp)** - Query Onchain data, like ERC20 tokens, transaction history, smart contract state.
 - **[Baserow](https://baserow.io/user-docs/mcp-server)** - Read and write access to your Baserow tables.
 - **[Box](https://github.com/box-community/mcp-server-box)** - Interact with the Intelligent Content Management platform through Box AI.
